@@ -773,6 +773,10 @@ weapon_magic_s,layer_4,-1,weapon/magic/s/thrust/background/ weapon/magic/s/thrus
 weapon_magic_simple,layer_1,140,weapon/magic/simple/foreground/ weapon/magic/simple/foreground/ weapon/magic/simple/foreground/ weapon/magic/simple/foreground/
 weapon_magic_simple,layer_2,9,weapon/magic/simple/background/ weapon/magic/simple/background/ weapon/magic/simple/background/ weapon/magic/simple/background/
 weapon_magic_wand,layer_1,140,weapon/magic/wand/male/ weapon/magic/wand/female/ weapon/magic/wand/male/ weapon/magic/wand//female/
+weapon_offhand_sword_arming,layer_1,141,weapon/sword/arming_offhand/universal/fg/ weapon/sword/arming_offhand/universal/fg/ weapon/sword/arming_offhand/universal/fg/ weapon/sword/arming_offhand/universal/fg/
+weapon_offhand_sword_arming,layer_2,9,weapon/sword/arming_offhand/universal/bg/ weapon/sword/arming_offhand/universal/bg/ weapon/sword/arming_offhand/universal/bg/ weapon/sword/arming_offhand/universal/bg/
+weapon_offhand_sword_arming,layer_3,145,weapon/sword/arming_offhand/attack_slash/ weapon/sword/arming_offhand/attack_slash/ weapon/sword/arming_offhand/attack_slash/ weapon/sword/arming_offhand/attack_slash/
+weapon_offhand_sword_arming,layer_4,9,weapon/sword/arming_offhand/attack_backslash/ weapon/sword/arming_offhand/attack_backslash/ weapon/sword/arming_offhand/attack_backslash/ weapon/sword/arming_offhand/attack_backslash/
 weapon_polearm_cane,layer_1,140,weapon/polearm/cane/male/ weapon/polearm/cane/female/ weapon/polearm/cane/male/ weapon/polearm/cane/female/
 weapon_polearm_dragonspear,layer_1,140,weapon/polearm/dragonspear/foreground/walk/ weapon/polearm/dragonspear/foreground/walk/ weapon/polearm/dragonspear/foreground/walk/ weapon/polearm/dragonspear/foreground/walk/
 weapon_polearm_dragonspear,layer_2,9,weapon/polearm/dragonspear/background/walk/ weapon/polearm/dragonspear/background/walk/ weapon/polearm/dragonspear/background/walk/ weapon/polearm/dragonspear/background/walk/
