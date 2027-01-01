@@ -21,12 +21,15 @@
     "idle",
     "jump",
     "sit",
-    "emote"
+    "emote",
+    "combat",
+    "1h_slash",
+    "1h_backslash"
   ],
   "credits": [
     {
       "file": "arms/armour/plate/male",
-      "notes": "original by wulax, recolors by bigbeargames; adapted to v3 bases and further recolors by bluecarrot16, climb/emote/jump by JaidynReiman",
+      "notes": "original by wulax, recolors by bigbeargames; adapted to v3 bases and further recolors by bluecarrot16, climb/emote/jump by JaidynReiman; combat idle/backslash (east and west only) derived from torso/clothes/longsleeve/longsleeves",
       "authors": [
         "Michael Whitlock (bigbeargames)",
         "Matthew Krohn (makrohn)",
@@ -41,7 +44,11 @@
       ],
       "urls": [
         "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
-        "http://opengameart.org/content/lpc-clothing-updates"
+        "http://opengameart.org/content/lpc-clothing-updates",
+        "https://opengameart.org/content/lpc-revised-character-basics",
+        "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+        "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+        "https://opengameart.org/content/lpc-expanded-simple-shirts"
       ]
     },
     {
