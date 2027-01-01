@@ -1,0 +1,73 @@
+{
+  "name": "Offhand Arming Sword",
+  "layer_1": {
+    "zPos": 141,
+    "male": "weapon/sword/arming_offhand/universal/fg/",
+    "muscular": "weapon/sword/arming_offhand/universal/fg/",
+    "female": "weapon/sword/arming_offhand/universal/fg/",
+    "pregnant": "weapon/sword/arming_offhand/universal/fg/",
+    "teen": "weapon/sword/arming_offhand/universal/fg/"
+  },
+  "layer_2": {
+    "zPos": 9,
+    "male": "weapon/sword/arming_offhand/universal/bg/",
+    "muscular": "weapon/sword/arming_offhand/universal/bg/",
+    "female": "weapon/sword/arming_offhand/universal/bg/",
+    "pregnant": "weapon/sword/arming_offhand/universal/bg/",
+    "teen": "weapon/sword/arming_offhand/universal/bg/"
+  },
+  "layer_3": {
+    "zPos": 145,
+    "custom_animation": "slash_128",
+    "male": "weapon/sword/arming_offhand/attack_slash/",
+    "muscular": "weapon/sword/arming_offhand/attack_slash/",
+    "female": "weapon/sword/arming_offhand/attack_slash/",
+    "pregnant": "weapon/sword/arming_offhand/attack_slash/",
+    "teen": "weapon/sword/arming_offhand/attack_slash/"
+  },
+  "layer_4": {
+    "zPos": 9,
+    "custom_animation": "backslash_128",
+    "male": "weapon/sword/arming_offhand/attack_backslash/",
+    "muscular": "weapon/sword/arming_offhand/attack_backslash/",
+    "female": "weapon/sword/arming_offhand/attack_backslash/",
+    "pregnant": "weapon/sword/arming_offhand/attack_backslash/",
+    "teen": "weapon/sword/arming_offhand/attack_backslash/"
+  },
+  "variants": [
+    "brass",
+    "bronze",
+    "ceramic",
+    "copper",
+    "gold",
+    "iron",
+    "silver",
+    "steel"
+  ],
+  "animations": [
+    "walk",
+    "idle",
+    "combat",
+    "slash_128",
+    "backslash_128"
+  ],
+  "preview_row": 1,
+  "credits": [
+    {
+      "file": "weapon/sword/arming_offhand",
+      "notes": "East and west facing only. Repositioned from weapon/sword/arming to sit in the free hand.",
+      "authors": [
+        "ElizaWy",
+        "JaidynReiman"
+      ],
+      "licenses": [
+        "OGA-BY 3.0"
+      ],
+      "urls": [
+        "https://github.com/ElizaWy/LPC/tree/main/Characters/Props/Sword%2001%20-%20Arming%20Sword",
+        "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+      ]
+    }
+  ],
+  "type_name": "weapon_offhand"
+}
